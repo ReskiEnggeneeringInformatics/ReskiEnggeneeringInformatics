@@ -147,21 +147,46 @@ Saya memiliki ketertarikan untuk mengembangkan karier pada bidang:
 
 ## 📫 Hubungi Saya
 
-- GitHub: https://github.com/ReskiEnggeneeringInformatics
-- Portfolio: https://github.com/ReskiEnggeneeringInformatics/portofolio
+- **GitHub:** [ReskiEnggeneeringInformatics](https://github.com/ReskiEnggeneeringInformatics)
+- **Portfolio:** [Website Portfolio](https://reskienggeneeringinformatics.github.io/portofolio/)
 
 ---
 
-### 💡 Motto
+## 📊 Aktivitas GitHub
 
-"Terus Belajar, Terus Berkembang, dan Terus Berkarya."
+Saya terus mengembangkan kemampuan pemrograman, mengelola repository, dan mempelajari teknologi baru melalui berbagai proyek dan latihan.
 
-Terima kasih telah mengunjungi profil GitHub saya!
+### 🖥️ IT Support & Networking
+
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=flat-square&logo=cisco&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Troubleshooting](https://img.shields.io/badge/Troubleshooting-555555?style=flat-square&logo=windows-terminal&logoColor=white)
+
+### 📊 Data Analytics
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### 💻 Programming & Web Development
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### 🗄️ Database & Development Tools
+
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 📊 Statistik GitHub
+## 💡 Motto
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ReskiEnggeneeringInformatics&show_icons=true&theme=tokyonight&hide_border=true)
+**"Terus Belajar, Terus Berkembang, dan Terus Berkarya."**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ReskiEnggeneeringInformatics&layout=compact&theme=tokyonight&hide_border=true)
+Terima kasih telah mengunjungi profil GitHub saya! 👋
