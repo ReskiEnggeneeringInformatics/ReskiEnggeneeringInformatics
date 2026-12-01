@@ -3,6 +3,15 @@
 
 ### Informatika | IT Support | Data Analyst
 
+<p align="center">
+  <img src="https://img.shields.io/badge/IT_Support-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Networking-0A66C2?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+</p>
+
 Selamat datang di profil GitHub saya!
 
 Saya merupakan lulusan S1 Teknik Informatika dari Universitas Handayani Makassar dengan IPK 3,73. Saya memiliki ketertarikan di bidang teknologi informasi, khususnya IT Support, Networking, Database Management, dan Data Analytics.
@@ -148,3 +157,11 @@ Saya memiliki ketertarikan untuk mengembangkan karier pada bidang:
 "Terus Belajar, Terus Berkembang, dan Terus Berkarya."
 
 Terima kasih telah mengunjungi profil GitHub saya!
+
+---
+
+## 📊 Statistik GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ReskiEnggeneeringInformatics&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ReskiEnggeneeringInformatics&layout=compact&theme=tokyonight&hide_border=true)
