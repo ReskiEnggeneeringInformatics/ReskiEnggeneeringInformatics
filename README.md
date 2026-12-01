@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Muh. Reski - IT Support and Data Analyst" />
+</p>
+
+---
+
 # Halo, Saya Muh. Reski, S.Kom 👋
 
 ### Informatika | IT Support | Data Analyst
